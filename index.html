@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ST</title>
+    
+    <!-- Mengambil Font Keren dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Mengambil Icon Sosial Media -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* --- 1. PENGATURAN DASAR (CSS) --- */
+        :root {
+            --primary-color: #2563eb; /* Warna Utama (Biru) */
+            --bg-color: #f8f9fa;      /* Warna Latar Belakang */
+            --text-color: #333333;    /* Warna Teks */
+            --card-bg: #ffffff;       /* Warna Kartu */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth; /* Efek scroll halus */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* --- 2. HEADER & HERO SECTION --- */
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            background-color: #ddd; /* Placeholder jika gambar belum ada */
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        /* --- 3. TOMBOL SOSIAL MEDIA (LINK BIO) --- */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn-social {
+            background: white;
+            color: var(--primary-color);
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-social:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* --- 4. KONTEN UTAMA --- */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2.section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+            position: relative;
+        }
+        
+        h2.section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: var(--primary-color);
+            margin: 10px auto;
+        }
+
+        /* --- 5. KARTU PORTOFOLIO --- */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 180px;
+            background-color: #ddd;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .card-desc {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* --- 6. FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .social-links { flex-direction: column; align-items: center; }
+            .btn-social { width: 80%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BAGIAN 1: HEADER & IDENTITAS -->
+    <header>
+        <!-- GANTI FOTO DI SINI: Ubah 'src' dengan link foto Anda atau nama file foto -->
+        <img src="profil.jpg" alt="Foto Profil" class="profile-img">
+        
+        <!-- GANTI NAMA & JUDUL DI SINI -->
+        <h1>Soni Tipagau</h1>
+        <p class="tagline">Trader | influencer  | Content Creator</p>
+
+        <!-- BAGIAN LINK SOSIAL MEDIA (BIO) -->
+        <div class="social-links">
+            <!-- Ganti href="#" dengan link asli Anda -->
+            <a href="https://www.instagram.com/mepa.47/" target="_blank" class="btn-social">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+            <a href="https://wa.me/082113800896" target="_blank" class="btn-social">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="https://www.tiktok.com/@trader_digital1" target="_blank" class="btn-social">
+                <i class="fab fa-linkedin"></i> Tik Tok
+            </a>
+            <a href="mailto:tipagausonny@gmail.com" class="btn-social">
+                <i class="fas fa-envelope"></i> Email
+            </a>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <!-- BAGIAN 2: TENTANG SAYA -->
+        <section id="about">
+            <h2 class="section-title">Tentang Saya</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <!-- GANTI TEKS TENTANG SAYA DI SINI -->
+                Halo! Saya adalah seorang anak muda yang memiliki keinginan besar untuk belajar dan berkembang. Saya bercita-cita menjadi seorang **trader** agar dapat memahami dunia keuangan dan mencapai kemandirian finansial. Selain itu, saya juga ingin menjadi **influencer** yang dapat berbagi pengetahuan, pengalaman, dan menyuarakan berbagai isu penting di masyarakat melalui media sosial, sehingga dapat memberikan pengaruh yang positif bagi banyak orang. 🚀.
+            </p>
+            
+            <div style="margin-top: 20px; text-align: center;">
+                <h3>Keahlian (Skills)</h3>
+                <div style="margin-top: 10px;">
+                    <span style="background: #e0e7ff; color: #3730a3; padding: 5px 10px; border-radius: 5px; margin: 5px; display: inline-block;">HTML & CSS</span>
+                    <span style="background: #e0e7ff; color: #3730a3; padding: 5px 10px; border-radius: 5px; margin: 5px; display: inline-block;">Desain Grafis</span>
+                    <span style="background: #e0e7ff; color: #3730a3; padding: 5px 10px; border-radius: 5px; margin: 5px; display: inline-block;">Copywriting</span>
+                    <span style="background: #e0e7ff; color: #3730a3; padding: 5px 10px; border-radius: 5px; margin: 5px; display: inline-block;">Manajemen Proyek</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 3: PORTOFOLIO / PROYEK -->
+        <section id="portfolio">
+            <h2 class="section-title">Hasil Karya</h2>
+            
+            <div class="portfolio-grid">
+                
+                <!-- PROYEK 1 -->
+                <div class="card">
+                    <!-- Ganti src dengan gambar proyek -->
+                    <img src="https://via.placeholder.com/400x300" alt="Proyek 1" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Nama Proyek 1</h3>
+                        <p class="card-desc">Deskripsi singkat tentang proyek ini. Apa yang Anda buat dan teknologi apa yang digunakan.</p>
+                        <a href="#" class="btn-link">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- PROYEK 2 -->
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300" alt="Proyek 2" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Nama Proyek 2</h3>
+                        <p class="card-desc">Deskripsi singkat tentang proyek ini. Fokus pada hasil yang dicapai.</p>
+                        <a href="#" class="btn-link">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- PROYEK 3 -->
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300" alt="Proyek 3" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Nama Proyek 3</h3>
+                        <p class="card-desc">Deskripsi singkat tentang proyek ini. Ceritakan tantangan yang dihadapi.</p>
+                        <a href="#" class="btn-link">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- BAGIAN 4: FOOTER -->
+    <footer>
+        <p>&copy; 2023 Nama Anda. Dibuat dengan sepenuh hati.</p>
+    </footer>
+
+</body>
+</html>
